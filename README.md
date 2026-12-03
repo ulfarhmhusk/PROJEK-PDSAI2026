@@ -12,7 +12,7 @@ Repositori ini berisi kode pelatihan, evaluasi eksperimen, laporan ilmiah, serta
 
 ---
 
-## 👥 Tim Peneliti — Kelompok 9
+## 👥 Anggota Kelompok — Kelompok 9
 
 | Nama | NIM | Program Studi |
 | :--- | :---: | :--- |

@@ -1,0 +1,103 @@
+{
+  "seed": 42,
+  "dataset": "yasharjebraeily/drowsy-detection-dataset",
+  "paper_a": "10.1109/ACCESS.2024.3381999",
+  "paper_b": "10.1109/ACCESS.2025.3598917",
+  "ga_layers": [
+    {
+      "conv_act": "relu",
+      "conv_drop": 0.1,
+      "dense": 256,
+      "dense_act": "relu",
+      "dense_drop": 0.1,
+      "filters": 16,
+      "kernel": 5,
+      "search_epochs": 12
+    },
+    {
+      "conv_act": "leaky_relu",
+      "conv_drop": 0.1,
+      "dense": 128,
+      "dense_act": "relu",
+      "dense_drop": 0.1,
+      "filters": 32,
+      "kernel": 7,
+      "search_epochs": 16
+    },
+    {
+      "conv_act": "relu",
+      "conv_drop": 0.25,
+      "dense": 256,
+      "dense_act": "leaky_relu",
+      "dense_drop": 0.4,
+      "filters": 64,
+      "kernel": 7,
+      "search_epochs": 16
+    },
+    {
+      "conv_act": "leaky_relu",
+      "conv_drop": 0.25,
+      "dense": 256,
+      "dense_act": "elu",
+      "dense_drop": 0.1,
+      "filters": 16,
+      "kernel": 7,
+      "search_epochs": 16
+    },
+    {
+      "conv_act": "relu",
+      "conv_drop": 0.4,
+      "dense": 256,
+      "dense_act": "elu",
+      "dense_drop": 0.1,
+      "filters": 64,
+      "kernel": 7,
+      "search_epochs": 16
+    },
+    {
+      "conv_act": "elu",
+      "conv_drop": 0.1,
+      "dense": 512,
+      "dense_act": "elu",
+      "dense_drop": 0.25,
+      "filters": 64,
+      "kernel": 3,
+      "search_epochs": 16
+    }
+  ],
+  "vit_backbone": "vit_base_patch16_224.augreg_in1k",
+  "temperatures": {
+    "GA-CNN transfer": 1.0598378275111973,
+    "GA-CNN dari awal": 0.9907354119349784,
+    "ViT ct": 1.4293535864440858,
+    "ViT ct_gap": 0.9483249501745421,
+    "ViT wgap": 1.4194189869418612,
+    "ViT ct_wgap": 1.5882284539790026,
+    "ViT ct_wgap_ecpe": 1.3342651865325204,
+    "ResNet50": 0.50000416330756,
+    "MobileNetV2": 0.5000054931201612,
+    "VGG16": 1.3413196572043724,
+    "GoogLeNet": 0.7354090515028,
+    "HOG-SVM": 1.0473126529299857
+  },
+  "thresholds": {
+    "GA-CNN transfer": 0.37098881031821507,
+    "GA-CNN dari awal": 0.16974139260169682,
+    "ViT ct": 0.42511452279371315,
+    "ViT ct_gap": 0.7164907140855602,
+    "ViT wgap": 0.2726755138989399,
+    "ViT ct_wgap": 0.21883223559594736,
+    "ViT ct_wgap_ecpe": 0.4401234052799761,
+    "ResNet50": 0.5,
+    "MobileNetV2": 0.5,
+    "VGG16": 0.3252607454362144,
+    "GoogLeNet": 0.5554603528288964,
+    "HOG-SVM": 0.23139575458821107,
+    "Fusi": 0.40522853479401827
+  },
+  "fusion_weight_ga": 0.6000000000000001,
+  "classes": [
+    "NATURAL",
+    "DROWSY"
+  ]
+}
